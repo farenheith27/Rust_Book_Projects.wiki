@@ -1,0 +1,4 @@
+# Homepage
+
+## Useful resources
+[Types]()
