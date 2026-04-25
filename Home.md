@@ -7,7 +7,7 @@ fn main () {
 }
 ```
 
-## Projects with comments
+# Projects with comments
 ### Guessing Game
 <details>
 <summary>Code</summary>
@@ -88,7 +88,7 @@ fn main() {
 ```
 </details>
 
-## Useful resources
+# Useful resources
 [Main Terminal commands](https://github.com/farenheith27/Rust_Book_Projects/wiki/Terminal)
 
 [Types](https://github.com/farenheith27/Rust_Book_Projects/wiki/Types)
