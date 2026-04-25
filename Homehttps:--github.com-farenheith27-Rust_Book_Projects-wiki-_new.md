@@ -1,4 +1,4 @@
-# Homepage
+# Basics
 ## Main Function
 Every Rust program starts with a __main function__:
 ```rust
