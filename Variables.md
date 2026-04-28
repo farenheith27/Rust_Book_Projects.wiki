@@ -51,8 +51,8 @@ fn main() {
 }
 ```
 
-### Commands
-| Command | Use | Example |
+### Keywords
+| Keyword | Use | Example |
 | - | - | - |
 | ```let``` | Declare a new **immutable** variable | ``` let v = 5; ``` |
 | ```mut``` | After ```let```, makes the variable mutable | ``` let mut v = 5; ``` |
@@ -91,7 +91,7 @@ fn main (){
 
 Constants are valid for the entire time a program runs, within the scope in which they were declared.
 
-### Commands
-| Command | Use | Example |
+### Keywords
+| Keyword | Use | Example |
 | - | - | - |
 | ```const``` | Declare a new constant | ``` const c = 5; ``` |
