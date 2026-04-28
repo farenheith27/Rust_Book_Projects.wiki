@@ -2,11 +2,12 @@
 ## Main Function
 Every Rust program has a __main function__:
 ```rust
+// Comments are written like this
 // This is Global Scope
 
 fn main () {
-  // Comments are written like this
-  // This is main function Scope
+  /* Comments are also written like this
+     This is main function Scope */
 }
 ```
 
