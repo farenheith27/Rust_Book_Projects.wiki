@@ -1,9 +1,12 @@
 # Basics
 ## Main Function
-Every Rust program starts with a __main function__:
+Every Rust program has a __main function__:
 ```rust
+// This is Global Scope
+
 fn main () {
   // Comments are written like this
+  // This is main function Scope
 }
 ```
 
