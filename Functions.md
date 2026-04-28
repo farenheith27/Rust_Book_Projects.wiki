@@ -21,7 +21,7 @@ fn another_function() {
 ```
 * Lines executes in appearance order anyway
 
-# Parameters and Arguments
+## Parameters and Arguments
 A function can have **parameters** to work with.
 * PARAMETERS: Special variables that are part of a function’s signature
 * ARGUMENTS: Concrete values assigned to parameters
@@ -44,7 +44,7 @@ fn main() {
 }
 ```
 
-# Statements and Expressions
+## Statements and Expressions
 * STATEMENTS: Instructions that performs actions and do not return a value
 * EXPRESSIONS: Return a value
 
