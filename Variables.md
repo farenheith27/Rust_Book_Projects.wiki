@@ -1,5 +1,5 @@
-# Variables
 [/variables](https://github.com/farenheith27/Rust_Book_Projects/tree/main/variables)
+# Variables
 ## Mutability
 By default, variables are **immutable**. <br>
 That means, once a value is assigned, can’t be changed.
