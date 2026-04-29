@@ -117,5 +117,5 @@ fn main() {
 | ```continue``` | Skips the remaining code in the block and jumps to the next iteration | ```continue;``` |
 | ```while() {}``` | Runs ```{}``` as long as ```()``` is ```true``` | ```while x < 3 {x += ;}```|
 | ```for``` x ```in``` y ```{}``` | Iterate x through y, runs ```{}``` as long as x remains in y range | ```for a in [1, 2, 3] {println!(“{x}”);}``` |
-| ```(x..y)``` | Defines a range of values from x to y included | ```for x in (1..4) {println!(“{x}”);}``` |
+| ```(x..y)``` | Defines a range of values from x (included) to y (exclusive) | ```for x in (1..4) {println!(“{x}”);}``` |
 | ```.rev()``` | Reverse the range defined before | ```for x in (1..4).rev() {println!(“{x}”);}``` |
