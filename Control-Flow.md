@@ -55,6 +55,56 @@ fn main() {
 > _```Rust wouldn’t be able to do that if the type of number was only determined at runtime; the compiler would be more complex and would make fewer guarantees about the code if it had to keep track of multiple hypothetical types for any variable.```_
 
 # ```loop```
+* Executes a block forever or until explicitly told to stop
+* Usually used to retry an operation which might fail, until successful
+
+## Returning a value
+It is possible to return a value at the end of the ```loop``` expression.
+| ```break``` | ```return``` |
+| - | - |
+| Used at the end of the code block | Can be used inside the code block |
+| Ends the loop | Do not end the loop, but exits the current function |
+
+## Labels
+Loops can be labeled to be distinguished. Syntax is:
+```rust
+‘loop_label: loop {
+  println!(“This loop prints over and over”);
+  
+  ‘nested_loop: loop {
+    println!(“This loop also prints over and over”);
+    break ‘loop_label;  // This command interrupts the main loop labeled ‘loop_label
+  }
+}
+```
+
+# ```while```
+* Loops need to evaluate a condition to continue run. This can be made by combining ```loop``` with ```if```, ```else``` and ```break```. To make easily readable loops, it’s possible to use a ```while``` loop instead
+* ```while``` loops eliminates a lot of nesting, making the code clearer
+```rust
+fn main() {
+  let mut number = 3;
+
+  while number != 0 {
+      println!("{number}!");
+
+      number -= 1;
+  }
+
+  println!("LIFTOFF!!!");
+}
+```
+
+# ```for```
+* When looping through a collection it’s possible to iterate using other loops
+  * Program will panic at runtime if index value or condition to test are incorrect
+  * Compiler will add runtime to perform conditional checks
+* ```for``` loops are preferred
+  * Code generated is more efficient
+
+* ```for``` loops are often used with a ```Range``` provided by the standard library of Rust
+  * Syntax is ```(x..y)``` where ```x``` is the first number (included) and ```y``` the second one (exclusive)
+  * Ranges can be reverted with ```.rev()``` method
 
 ### Keywords
 | Keyword | Use | Example |
